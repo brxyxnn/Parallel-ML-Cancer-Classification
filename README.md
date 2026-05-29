@@ -1,6 +1,6 @@
 # Parallel Cancer Classification Pipeline
 
-A machine learning system that trains four classifiers on a high-dimensional gene expression dataset, implemented three ways — MPI, Python multiprocessing, and Numba JIT — to evaluate real-world parallelization tradeoffs across performance, accuracy, and practicality.
+A machine learning system that trains four classifiers on a high-dimensional gene expression dataset, implemented three ways: MPI, Python multiprocessing, and Numba JIT, in order to evaluate real-world parallelization tradeoffs across performance, accuracy, and practicality.
 
 Built for CS 4328 (Parallel Computing) at the University of Houston-Downtown.
 
